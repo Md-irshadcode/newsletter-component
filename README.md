@@ -15,4 +15,4 @@ Designed to help users subscribe to a newsletter with a simple and elegant UI.
 - Easy to integrate into any project
 
 ## Live Demo
-[Click here](https://your-username.github.io/newsletter-component)
+[Click here](https://md-irshadcode.github.io/newsletter-component/)
